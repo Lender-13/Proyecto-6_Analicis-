@@ -34,5 +34,7 @@ python analisis_ventas.py
 
 ## Ejecución
 
-<!-- Pega aquí la captura de pantalla: ![Ejecución](<img width="1920" height="1080" alt="Screenshot 2026-12-08 233101" src="https://github.com/user-attachments/assets/b529a8dc-1912-4b4a-8ad4-5902bd8ab2b7" />
-) -->
+<!-- Pega aquí la captura de pantalla: ![Ejecución]() -->
+<img width="1920" height="1080" alt="Screenshot 2026-12-08 233101" src="https://github.com/user-attachments/assets/996054a6-5755-4cb8-81d3-841ed3cba167" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-08 232802" src="https://github.com/user-attachments/assets/bce0451a-d872-4109-a161-99c14dd3ac9b" />
+
