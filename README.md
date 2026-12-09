@@ -34,4 +34,5 @@ python analisis_ventas.py
 
 ## Ejecución
 
-<!-- Pega aquí la captura de pantalla: ![Ejecución](captura.png) -->
+<!-- Pega aquí la captura de pantalla: ![Ejecución](<img width="1920" height="1080" alt="Screenshot 2026-12-08 233101" src="https://github.com/user-attachments/assets/b529a8dc-1912-4b4a-8ad4-5902bd8ab2b7" />
+) -->
